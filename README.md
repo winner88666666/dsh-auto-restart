@@ -4,8 +4,8 @@ A [DeepSeek Harness](https://github.com/deepseek-ai/DeepSeek-Harness) bundle tha
 
 ## Install
 
-- In DSH: **Plugins → Discover**, search for `dsh-auto-restart`, and install.
-- Or from a terminal: `dsh plugin add dsh-auto-restart`.
+- In DSH: **Plugins → Discover**, search for `@winner88666666/dsh-auto-restart`, and install.
+- Or from a terminal: `dsh plugin add @winner88666666/dsh-auto-restart`.
 - Local checkout: `dsh plugin add ./path/to/dsh-auto-restart`.
 
 ## Usage
