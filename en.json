@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Auto restart button",
+    "description": "Adds a Restart button to the top-right title bar of DeepSeek Harness on Windows. Confirming it schedules a one-shot Windows Scheduled Task that closes the running app and reopens the same installation a few seconds later. All open sessions are closed, so save your work first; other platforms are not supported.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "自动重启按钮",
+    "description": "在 Windows 桌面版 DeepSeek Harness 右上角标题栏添加“重启”按钮。确认后会安排一个一次性 Windows 计划任务，几秒后关闭当前应用并以原安装路径重新打开。所有打开的会话都会关闭，请先保存工作；不支持其他平台。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
